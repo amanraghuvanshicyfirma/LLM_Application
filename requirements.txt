@@ -1,0 +1,25 @@
+langchain==1.4.*
+langchain-openai
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+langchain-community<0.4
+sentence-transformers
+chromadb
+pypdf
+python-dotenv
+pandas
+streamlit
+ragas==0.4.3
+presidio-analyzer
+presidio-anonymizer
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# CPU-only PyTorch keeps the Docker image much smaller
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+fastapi
+uvicorn[standard]
+httpx
+pytest

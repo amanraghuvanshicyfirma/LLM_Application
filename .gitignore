@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+Mod_10_RAGAPP/
+chroma_db/
+hf_cache/
+requests.jsonl
+.DS_Store

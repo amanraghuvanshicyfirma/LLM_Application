@@ -1,0 +1,16 @@
+question,Faithfulness_score,Recall_Score,Precision_Score,answer
+How long do I have to return a sofa?,0.3333333333333333,1.0,0.99999999995,"You can return a sofa within 7 days of delivery, provided it is unused and in its original packaging. [1]"
+What is the warranty on the non-stick coating,1.0,1.0,0.9999999999,"The non-stick coating on cookware, including a frying pan, is covered for 12 months from the delivery date. [1]"
+How much is express delivery and what is the ,0.5,1.0,0.9999999999,"Express delivery costs Rs 149, and orders placed before 2 pm are delivered the next working day. [1]"
+When will I get my refund if I paid by UPI?,1.0,1.0,0.9999999999,UPI refunds are processed within 3 working days after the returned item reaches our warehouse. [1]
+What happens if the courier fails to deliver ,1.0,1.0,0.9999999999,"If all three delivery attempts fail, the order is returned to the warehouse and cancelled, and you’re refunded the order"
+"Can I pay cash on delivery for a Rs 12,000 or",1.0,1.0,0.99999999995,"No. Cash on delivery is available only for orders up to Rs 10,000. [1]"
+How long does delivery to Ladakh take?,1.0,1.0,0.9999999999,Delivery to Ladakh may take up to 12 working days. [1]
+Can I return a mattress after sleeping on it?,1.0,1.0,0.9999999999,"Yes, you can return a mattress after sleeping on it within 30 nights of delivery; this is limited to one trial return pe"
+Can I add my GSTIN after the order has shippe,1.0,1.0,0.9999999999,No. A GSTIN cannot be added after the order has shipped. [1]
+When do my reward points expire?,1.0,1.0,0.9999999999,Reward points expire 12 months after they are earned. [1]
+How do I reach Gold tier and what do I get?,0.6666666666666666,1.0,0.9999999999,"Members who spend Rs 50,000 or more in a calendar year reach Gold tier. Gold members get free express delivery and doubl"
+How long does it take to delete my account da,1.0,1.0,0.9999999999,Account and data deletion requests are completed within 30 days. [1]
+My dinner set arrived broken. What should I d,0.75,1.0,0.9999999999,Report the damage within 48 hours of delivery and provide photos of the dinner set and its packaging; you can choose a r
+"Is EMI available on a Rs 2,500 order?",0.0,1.0,0.9999999999,I was not able to find any relevant result on this concern. Please let me know if I can connect you with our team at Kav
+Will a store match the website price?,1.0,1.0,0.9999999999,"Yes. For in-store purchases made within the previous 7 days, we’ll match the price shown on our website that same day, o"
